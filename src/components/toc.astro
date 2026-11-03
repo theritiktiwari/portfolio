@@ -9,30 +9,28 @@ const { headings } = Astro.props;
 const filtered = headings.filter((h) => h.depth <= 3);
 ---
 
-{
-	filtered.length > 0 && (
-		<nav aria-label="Table of contents" class="space-y-1">
-			<p class="text-muted-foreground mb-3 text-xs font-semibold tracking-widest uppercase">
-				On this page
-			</p>
-			<ul class="scrollbar-hide max-h-[calc(100vh-8rem)] space-y-1 overflow-y-auto pl-5">
-				{filtered.map((h) => (
-					<li>
-						<a
-							href={`#${h.slug}`}
-							class:list={[
-								"text-foreground hover:text-foreground toc-link block py-0.5 text-sm leading-snug transition-colors",
-								h.depth === 3 && "pl-4",
-							]}
-						>
-							{h.text}
-						</a>
-					</li>
-				))}
-			</ul>
-		</nav>
-	)
-}
+{filtered.length > 0 && (
+	<nav aria-label="Table of contents" class="space-y-1">
+		<p class="text-muted-foreground mb-3 text-xs font-semibold tracking-widest uppercase">
+			On this page
+		</p>
+		<ul class="scrollbar-hide max-h-[calc(100vh-8rem)] space-y-1 overflow-y-auto pl-5">
+			{filtered.map((h) => (
+				<li>
+					<a
+						href={`#${h.slug}`}
+						class:list={[
+							"text-foreground hover:text-foreground toc-link block py-0.5 text-sm leading-snug transition-colors",
+							h.depth === 3 && "pl-4",
+						]}
+					>
+						{h.text}
+					</a>
+				</li>
+			))}
+		</ul>
+	</nav>
+)}
 
 <script>
 	const nav = document.querySelector<HTMLElement>('[aria-label="Table of contents"]');

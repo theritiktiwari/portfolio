@@ -52,9 +52,7 @@ const featuredPosts = posts
 	description="Thoughts on software engineering, system design, and the craft of building things."
 >
 	<div class="mx-auto -mt-12 md:-mt-16 lg:mt-0 lg:mb-24">
-		<nav
-			class="bg-background/75 sticky top-0 z-20 mx-auto mb-4 flex w-full items-center gap-5 py-5 backdrop-blur"
-		>
+		<nav class="bg-background/75 sticky top-0 z-20 mx-auto mb-4 flex w-full items-center gap-5 py-5 backdrop-blur">
 			<a
 				href="/"
 				class="text-muted-foreground hover:text-primary flex items-center gap-1.5 text-sm transition-colors"
@@ -80,20 +78,19 @@ const featuredPosts = posts
 				Technical Log
 			</h1>
 			<p class="text-muted-foreground mt-3 text-lg">
-				{postCountText} on full-stack architecture, distributed systems, and the engineering craft.
+				{postCountText} on full-stack architecture, distributed systems, and the engineering
+				craft.
 			</p>
 		</header>
 
 		<main id="content">
-			{
-				posts.length === 0 ? (
-					<p class="text-muted-foreground py-16 text-center text-lg">
-						No posts yet. Check back soon.
-					</p>
-				) : (
-					<BlogPosts posts={posts} featuredPosts={featuredPosts} client:load />
-				)
-			}
+			{posts.length === 0 ? (
+				<p class="text-muted-foreground py-16 text-center text-lg">
+					No posts yet. Check back soon.
+				</p>
+			) : (
+				<BlogPosts posts={posts} featuredPosts={featuredPosts} client:load />
+			)}
 		</main>
 	</div>
 </Layout>
