@@ -13,6 +13,8 @@ on:
       - "*.config.*"
       - "package.json"
       - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - ".nvmrc"
       - ".github/workflows/ci.yml"
   push:
     branches:
@@ -23,6 +25,8 @@ on:
       - "*.config.*"
       - "package.json"
       - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - ".nvmrc"
       - ".github/workflows/ci.yml"
 
 jobs:
