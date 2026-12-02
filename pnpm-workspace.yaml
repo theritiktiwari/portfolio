@@ -4,10 +4,10 @@ overrides:
   "@tailwindcss/typography>postcss-selector-parser": ^6.1.5
   "minimatch@10.2.6": 11.0.1
 
-ignoredBuiltDependencies:
-  - sharp
-  - unrs-resolver
+engineStrict: true
 
-onlyBuiltDependencies:
-  - esbuild
-  - msw
+allowBuilds:
+  esbuild: true
+  msw: true
+  sharp: false
+  unrs-resolver: false
