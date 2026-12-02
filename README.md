@@ -6,8 +6,8 @@
 [![Lighthouse Performance](https://img.shields.io/badge/Lighthouse-95%2B-success?style=flat-square&logo=lighthouse)](https://ritiktiwari.com)
 [![Built with Astro](https://img.shields.io/badge/Built%20with-Astro%205-BC52EE?logo=astro)](https://astro.build)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript)](https://www.typescriptlang.org)
-[![Node](https://img.shields.io/badge/node-%3E%3D22.0.0-brightgreen?logo=node.js)](https://nodejs.org/en)
-[![pnpm](https://img.shields.io/badge/pnpm-%3E%3D10.27.0-F69220?logo=pnpm)](https://pnpm.io)
+[![Node](https://img.shields.io/badge/node-26.x-brightgreen?logo=node.js)](https://nodejs.org/en)
+[![pnpm](https://img.shields.io/badge/pnpm-12.x-F69220?logo=pnpm)](https://pnpm.io)
 
 The third iteration of [ritiktiwari.com](https://ritiktiwari.com). Migrated from Next.js to Astro to ship zero runtime JavaScript by default and achieve maximum Lighthouse scores across all categories.
 
